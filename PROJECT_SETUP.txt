@@ -1,0 +1,22 @@
+SAVORLY — NEPALI RECIPE EXPLORER
+
+This archive contains the Flutter source code and project configuration.
+
+To generate native Android/iOS runner folders:
+1. Install Flutter and the Flutter/Dart extensions in Visual Studio Code.
+2. From the parent folder, run:
+   flutter create --platforms=android,ios recipe_explorer
+3. Replace the generated pubspec.yaml and lib/ folder with the versions in this archive.
+4. Run:
+   flutter pub get
+   flutter run
+
+If you already have a Flutter project, copy this archive's lib/ and pubspec.yaml into it, then run flutter pub get.
+
+Before submitting:
+- Replace ADD YOUR STUDENT ID in lib/screens/about_screen.dart.
+- Add your own photo if required.
+- Add screenshots to README.md.
+- Commit your work regularly.
+
+IMPORTANT: All menu categories and all recipes are Nepali dishes only. Recipe browsing is local/offline; favorites are saved with shared_preferences.
