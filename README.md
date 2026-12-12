@@ -89,7 +89,7 @@ assets/
 
 ## Developer
 
-**Bohora Bikesh**
+**Bohora Bikash**
 
 Student ID: 2024591034
 

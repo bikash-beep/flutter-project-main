@@ -9,7 +9,7 @@ void showAboutAppDialog(BuildContext context) {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('Name: Bohora Bikesh'),
+          Text('Name: Bohora Bikash'),
           SizedBox(height: 4),
           Text('Student ID: 2024591034'),
           SizedBox(height: 12),
