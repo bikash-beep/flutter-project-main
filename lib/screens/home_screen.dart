@@ -77,7 +77,13 @@ class _HomeScreenState extends State<HomeScreen> {
           },
           child: LayoutBuilder(
             builder: (context, constraints) {
-              const crossAxisCount = 3;
+              final width = constraints.maxWidth;
+
+              final crossAxisCount = width > 700
+                  ? 4
+                  : width > 450
+                      ? 3
+                      : 2;
 
               return SingleChildScrollView(
                 physics: const AlwaysScrollableScrollPhysics(),
@@ -247,17 +253,17 @@ class _HomeScreenState extends State<HomeScreen> {
 
                     const SizedBox(height: 20),
 
-                    // CATEGORY GRID - 3 COLUMNS
+                    // CATEGORY GRID
                     GridView.builder(
                       shrinkWrap: true,
                       physics: const NeverScrollableScrollPhysics(),
                       itemCount: categories.length,
                       gridDelegate:
-                          const SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: 3,
-                        crossAxisSpacing: 10,
+                          SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: crossAxisCount,
+                        crossAxisSpacing: 14,
                         mainAxisSpacing: 16,
-                        childAspectRatio: 0.80,
+                        childAspectRatio: 0.88,
                       ),
                       itemBuilder: (context, index) {
                         final category = categories[index];
@@ -400,7 +406,7 @@ class _CategoryCard extends StatelessWidget {
               ),
             ),
 
-            // CATEGORY NAME - BOLD
+            // Category name
             Padding(
               padding: const EdgeInsets.symmetric(
                 horizontal: 9,
